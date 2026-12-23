@@ -10,5 +10,5 @@
 
 window.CONFIG = {
   API_URL:
-    "https://script.google.com/macros/s/AKfycbzFgyuCBgXS5JLC1KuI_fKB0tBItTrSPzXSGPZl_ML7Kcz_Mch5fkAx670JIOt3h9I8pw/exec",
+    "https://script.google.com/macros/s/AKfycbxQos3Qs1KD13JPuo9nBFeuyg7Wsvp2FacR6pzaXovASPcN-EpWN768QZo5AY-D4SjohA/exec",
 };
